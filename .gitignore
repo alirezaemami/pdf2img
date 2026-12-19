@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*_images/
+*_images.zip
+build/
+dist/
+*.spec
